@@ -1,0 +1,21 @@
+name: b2b_textile_app
+description: "A gorgeous design-focused B2B custom textile marketplace app built in Flutter. Features volume scales, customization, GST calculation, and logistics hub selectors."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.1
+
+flutter:
+  uses-material-design: true
